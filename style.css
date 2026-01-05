@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body{
+    min-width: 100%;
+    min-height: auto;
+    text-align: center;
+    background-color: #282C31;
+    color: white;
+    cursor: pointer;
+}
+
+h1{
+    margin-top: 2rem;
+}
+
+table{
+    min-width: 60%;
+    margin: 0 auto;
+    margin-top: 2rem;
+}
+th,td{
+    padding: .8rem 4.5rem;
+}
+
+.head-01{
+    background-color: white;
+    color: black;
+}
+.head-02{
+    background-color: #FF9D01;
+}
+.head-03{
+    background-color: #EA3C42;
+}
+.head-04{
+    background-color: #07B8C7;
+}
+.pera-01{
+    color: #FF9D01;
+    font-size: 2.1rem;
+    font-weight: 600;
+}
+.pera-02{
+    color: #EA3C42;
+    font-size: 2.1rem;
+    font-weight: 600;
+}
+.pera-03{
+    color: #07B8C7;
+    font-size: 2.1rem;
+    font-weight: 600;
+}
+.fa-check{
+    color: #FF9D01;
+    font-size: 1.5rem;
+    font-weight: bolder;
+}
+button{
+    padding: .5rem 2rem;
+    background-color: #EA3C42;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+button:hover{
+    transition: .8s;
+    background-color: #FF9D01;
+    color: white;
+}
